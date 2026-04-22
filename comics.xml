@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<libreria_comics xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+ xsi:noNamespaceSchemaLocation="comics.xsd" nombre="El Multiverso" fundacion="1995-10-25">
+    
+    <comic id="C-001" formato="grapa">
+        <titulo>The Amazing Spider-Man #1</titulo>
+        <autor>Stan Lee</autor>
+        <editorial>Marvel</editorial>
+        <precio moneda="EUR">4.50</precio>
+        <stock>15</stock>
+        <fecha_publicacion>1963-03-01</fecha_publicacion>
+    </comic>
+
+    <comic id="C-002" formato="tomo">
+        <titulo>Watchmen</titulo>
+        <autor>Alan Moore</autor>
+        <editorial>DC Comics</editorial>
+        <precio moneda="USD">29.99</precio>
+        <stock>5</stock>
+    </comic>
+
+    <comic id="C-003" formato="digital">
+        <titulo>Saga</titulo>
+        <autor>Brian K. Vaughan</autor>
+        <editorial>Image Comics</editorial>
+        <precio moneda="EUR">12.00</precio>
+        <stock>0</stock>
+        <fecha_publicacion>2012-03-14</fecha_publicacion>
+    </comic>
+
+</libreria_comics>

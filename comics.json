@@ -1,0 +1,48 @@
+{
+  "$id": "http://iessanalberto.com/schemas/comics.json",
+    "$schema": "./comicsSchema.json",
+    "libreria_comics": {
+    "nombre": "El Multiverso",
+    "fundacion": "1995-10-25",
+    "comics": [
+      {
+        "id": "C-001",
+        "formato": "grapa",
+        "titulo": "The Amazing Spider-Man #1",
+        "autor": "Stan Lee",
+        "editorial": "Marvel",
+        "precio": {
+          "valor": 4.50,
+          "moneda": "EUR"
+        },
+        "stock": 15,
+        "fecha_publicacion": "1963-03-01"
+      },
+      {
+        "id": "C-002",
+        "formato": "tomo",
+        "titulo": "Watchmen",
+        "autor": "Alan Moore",
+        "editorial": "DC Comics",
+        "precio": {
+          "valor": 29.99,
+          "moneda": "USD"
+        },
+        "stock": 5
+      },
+      {
+        "id": "C-003",
+        "formato": "digital",
+        "titulo": "Saga",
+        "autor": "Brian K. Vaughan",
+        "editorial": "Image Comics",
+        "precio": {
+          "valor": 12.00,
+          "moneda": "EUR"
+        },
+        "stock": 0,
+        "fecha_publicacion": "2012-03-14"
+      }
+    ]
+  }
+}
